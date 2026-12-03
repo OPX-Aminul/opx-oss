@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000018,
-    "versionName": "1.0.18",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.18/opxOSS-1.0.18.apk",
-    "sha256": "0a3bbde60bcb27db859e4afbffb735b99c0c6920b060cce37e6be070ee824fb6",
-    "size": 97196901,
+    "versionCode": 1000019,
+    "versionName": "1.0.19",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.19/opxOSS-1.0.19.apk",
+    "sha256": "40c753b26aad10cfd0bcb53a14968c34129c28f84b76171d6f3dbfd5386badaf",
+    "size": 97195577,
     "mandatory": false,
-    "changelog": "Admin coin-price changes now reach the app within ~10 minutes instead of a day."
+    "changelog": "Arsenal launch now uses its own admin price; removed the two unused action ids from the panel."
   },
   "news": [
     {
