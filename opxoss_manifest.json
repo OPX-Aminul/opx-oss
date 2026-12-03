@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000014,
-    "versionName": "1.0.14",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.14/opxOSS-1.0.14.apk",
-    "sha256": "1673925089bcb80ae4186da54069f7448be97fb2e6bed27dcb11eaa32bad2f2d",
-    "size": 97191833,
+    "versionCode": 1000015,
+    "versionName": "1.0.15",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.15/opxOSS-1.0.15.apk",
+    "sha256": "191bc27b729b09f7409c5b7095d4c2c62e3fd1e2ee253079869ea385659bcfa5",
+    "size": 97192933,
     "mandatory": false,
-    "changelog": "Ads fixed: the Start.io SDK starts with the app, every ad request is actually sent (dashboard banner, interstitial, rewarded), a missed SDK init can no longer disable ads for the session, rewarded ads have their own cooldown so earning coins is never blocked, coin fallback works offline and on no fill, and the no-ad dialog now states the real reason."
+    "changelog": "Performance release: the app opens and switches screens much faster.\n\n- The encrypted settings store is unlocked once per run instead of on every screen (it was decrypting the whole file on each licence/balance read).\n- Licence tier, expiry, ban state and the coin rules are kept in memory and refreshed in the background.\n- The coin balance is cached and the coin database is opened before any screen needs it.\n- Log loading, policy refresh, coin sync and the licence re-check now run off the main thread, after the first screen is already visible.\n- The USB watcher is a single 2 s timer that stops when the app is in the background (it used to be re-created on every launch and polled every 300 ms).\n- Dashboard counts are computed in the background, the tool grid is built after the first frame, and the storage permission is asked once per session.\n- Ad SDK start-up is moved just past the first frame; ads and the coin fallback behave exactly as before."
   },
   "news": [
     {
