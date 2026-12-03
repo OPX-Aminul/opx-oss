@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000012,
-    "versionName": "1.0.12",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.12/opxOSS-1.0.12.apk",
-    "sha256": "3a55fea086f9ecd750b1f004cf65c04db195852753c2a96775df4e1603dca5b6",
-    "size": 96491913,
+    "versionCode": 1000013,
+    "versionName": "1.0.13",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.13/opxOSS-1.0.13.apk",
+    "sha256": "3286614d9344fca81366db11ed309cfaa70d01df34443a27da56f4f37f03ccba",
+    "size": 97188969,
     "mandatory": false,
-    "changelog": "Fix: nmap report dialog failed to compile (AdvancedProcess.output shadowing the report TextView)."
+    "changelog": "License tiers + expiry, free-key portal page, offline coins, Start.io ads."
   },
   "news": [
     {
