@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000017,
-    "versionName": "1.0.17",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.17/opxOSS-1.0.17.apk",
-    "sha256": "e730004fb703e42dac3448381dd2a9309f8d639aaa57e3a555bd59f9a4a91f23",
-    "size": 97196533,
+    "versionCode": 1000018,
+    "versionName": "1.0.18",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.18/opxOSS-1.0.18.apk",
+    "sha256": "0a3bbde60bcb27db859e4afbffb735b99c0c6920b060cce37e6be070ee824fb6",
+    "size": 97196901,
     "mandatory": false,
-    "changelog": "Coins per attack button (WiFi 8 attacks + FABs, local exploit/netcut, nmap, nuclei, metasploit launch/run, arsenal, hydra, copy secret), per-button prices from the admin panel, refund-on-failure switch, Start.io diagnostics and a test_ads build input."
+    "changelog": "Admin coin-price changes now reach the app within ~10 minutes instead of a day."
   },
   "news": [
     {
