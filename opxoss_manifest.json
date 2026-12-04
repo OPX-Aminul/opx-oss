@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000020,
-    "versionName": "1.0.20",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.20/opxOSS-1.0.20.apk",
-    "sha256": "71b6037855f44f2d8459c1285e10fec0ad3aece45da979e6f58d9a98062b1559",
-    "size": 97202353,
+    "versionCode": 1000021,
+    "versionName": "1.0.21",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.21/opxOSS-1.0.21.apk",
+    "sha256": "e88a0e5ff113e32a47bfefb3011f73559def7d490547c03c63463bfa7cb88725",
+    "size": 97204165,
     "mandatory": false,
-    "changelog": "Tier rules: Pro is admin-only (Contact the admin), Medium defaults to 7 days and 50 coins, per-tier start coins; coins can be earned from website tasks and sync into the app; portal auto-translates by country."
+    "changelog": "License key convenience: copy the activated key from the balance screen in one tap, and the app hands it to the portal automatically (#key=...) so the task page and portal open with the key already filled in and saved."
   },
   "news": [
     {
