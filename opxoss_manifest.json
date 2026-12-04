@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000022,
-    "versionName": "1.0.22",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.22/opxOSS-1.0.22.apk",
-    "sha256": "109909d3c3e704c0ce745512e38aad951dda8d57c4fd3ec295787eaf808f2c52",
-    "size": 97204317,
+    "versionCode": 1000023,
+    "versionName": "1.0.23",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.23/opxOSS-1.0.23.apk",
+    "sha256": "3e6112adb85eb64a9dbfc4d15646490375b0e4b5b2851a306b3f33f41d2282f6",
+    "size": 97207229,
     "mandatory": false,
-    "changelog": "Portal moves to GitHub Pages; app refreshes config once a day and re-verifies the license daily to stay inside the Supabase free tier."
+    "changelog": "Portal is now https://opx-aminul.github.io/opx-license with the new Adsterra units. App: the built-in portal default points at that site, and Your Balance can change the license key without reinstalling."
   },
   "news": [
     {
