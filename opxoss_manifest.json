@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000019,
-    "versionName": "1.0.19",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.19/opxOSS-1.0.19.apk",
-    "sha256": "40c753b26aad10cfd0bcb53a14968c34129c28f84b76171d6f3dbfd5386badaf",
-    "size": 97195577,
+    "versionCode": 1000020,
+    "versionName": "1.0.20",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.20/opxOSS-1.0.20.apk",
+    "sha256": "71b6037855f44f2d8459c1285e10fec0ad3aece45da979e6f58d9a98062b1559",
+    "size": 97202353,
     "mandatory": false,
-    "changelog": "Arsenal launch now uses its own admin price; removed the two unused action ids from the panel."
+    "changelog": "Tier rules: Pro is admin-only (Contact the admin), Medium defaults to 7 days and 50 coins, per-tier start coins; coins can be earned from website tasks and sync into the app; portal auto-translates by country."
   },
   "news": [
     {
