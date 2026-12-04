@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000021,
-    "versionName": "1.0.21",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.21/opxOSS-1.0.21.apk",
-    "sha256": "e88a0e5ff113e32a47bfefb3011f73559def7d490547c03c63463bfa7cb88725",
-    "size": 97204165,
+    "versionCode": 1000022,
+    "versionName": "1.0.22",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.22/opxOSS-1.0.22.apk",
+    "sha256": "109909d3c3e704c0ce745512e38aad951dda8d57c4fd3ec295787eaf808f2c52",
+    "size": 97204317,
     "mandatory": false,
-    "changelog": "License key convenience: copy the activated key from the balance screen in one tap, and the app hands it to the portal automatically (#key=...) so the task page and portal open with the key already filled in and saved."
+    "changelog": "Portal moves to GitHub Pages; app refreshes config once a day and re-verifies the license daily to stay inside the Supabase free tier."
   },
   "news": [
     {
