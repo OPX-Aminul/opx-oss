@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000023,
-    "versionName": "1.0.23",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.23/opxOSS-1.0.23.apk",
-    "sha256": "3e6112adb85eb64a9dbfc4d15646490375b0e4b5b2851a306b3f33f41d2282f6",
-    "size": 97207229,
+    "versionCode": 1000024,
+    "versionName": "1.0.24",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.24/opxOSS-1.0.24.apk",
+    "sha256": "bacf70bba9a02b92edcc5235094cb0f8e1d50de91009ba341ae5deecdaa70053",
+    "size": 97208109,
     "mandatory": false,
-    "changelog": "Portal is now https://opx-aminul.github.io/opx-license with the new Adsterra units. App: the built-in portal default points at that site, and Your Balance can change the license key without reinstalling."
+    "changelog": "- Expired license keys are now refused instead of re-binding, and the validity clock starts at the first activation (3-day free key shows 3 days, rounded up).\n- The portal intro step is ad-free; ads start only after a plan is picked.\n- Fewer ad slots per page (free 3, home 2, tasks 1+1, download 1) and adsterra.js is deferred for a faster load."
   },
   "news": [
     {
