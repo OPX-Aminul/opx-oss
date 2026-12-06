@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000024,
-    "versionName": "1.0.24",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.24/opxOSS-1.0.24.apk",
-    "sha256": "bacf70bba9a02b92edcc5235094cb0f8e1d50de91009ba341ae5deecdaa70053",
-    "size": 97208109,
+    "versionCode": 1000025,
+    "versionName": "1.0.25",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.25/opxOSS-1.0.25.apk",
+    "sha256": "98a98ce7e8faa8ae24f5bd043cec8674b1a043bf0c1df0f04b6dfd38f7a3d3c6",
+    "size": 97238186,
     "mandatory": false,
-    "changelog": "- Expired license keys are now refused instead of re-binding, and the validity clock starts at the first activation (3-day free key shows 3 days, rounded up).\n- The portal intro step is ad-free; ads start only after a plan is picked.\n- Fewer ad slots per page (free 3, home 2, tasks 1+1, download 1) and adsterra.js is deferred for a faster load."
+    "changelog": "Store: bundles (license days + coins), coin packs and separate license-key packs, paid with Nagad / bKash / Binance. Prices in BDT convert to the buyer's currency; outside Bangladesh only Binance is offered. Manual slip approval in the admin panel, and three rejected slips ban the key and the phone."
   },
   "news": [
     {
