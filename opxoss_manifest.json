@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000028,
-    "versionName": "1.0.28",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.28/opxOSS-1.0.28.apk",
-    "sha256": "cf5be8f996a83da7e3547fa4958fab0674dfd6f0ddd007cc04764ac33a301271",
-    "size": 97238966,
+    "versionCode": 1000029,
+    "versionName": "1.0.29",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.29/opxOSS-1.0.29.apk",
+    "sha256": "4e59b49254374aed62f732d60e1bad969df30f490ab94bd34155d32519fd6652",
+    "size": 97239114,
     "mandatory": false,
-    "changelog": "Approved store bundles and coin packs now reach the app, checkout syncs an approval immediately, admin store/bans/task panel responses are aligned, and the retired backend references are gone."
+    "changelog": "License-key orders now extend the active key (days + tier), approved grants are applied atomically, unapplied approvals can be re-applied from the panel, failed grants are retried by the app, duplicate transaction errors are clearer, and the intro free-key button has a distinct amber design."
   },
   "news": [
     {
