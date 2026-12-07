@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000027,
-    "versionName": "1.0.27",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.27/opxOSS-1.0.27.apk",
-    "sha256": "b5a11b50d55e6cbb07a2989b785949e56091b39e54bd07ff92a9ff8d3bb1043d",
-    "size": 97237686,
+    "versionCode": 1000028,
+    "versionName": "1.0.28",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.28/opxOSS-1.0.28.apk",
+    "sha256": "cf5be8f996a83da7e3547fa4958fab0674dfd6f0ddd007cc04764ac33a301271",
+    "size": 97238966,
     "mandatory": false,
-    "changelog": ""
+    "changelog": "Approved store bundles and coin packs now reach the app, checkout syncs an approval immediately, admin store/bans/task panel responses are aligned, and the retired backend references are gone."
   },
   "news": [
     {
