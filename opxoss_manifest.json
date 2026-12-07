@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000026,
-    "versionName": "1.0.26",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.26/opxOSS-1.0.26.apk",
-    "sha256": "5c3ea0cdc8d90aad5c9fd4384fcc17e708ccaac627654de0e38fea575444fa63",
-    "size": 97237694,
+    "versionCode": 1000027,
+    "versionName": "1.0.27",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.27/opxOSS-1.0.27.apk",
+    "sha256": "b5a11b50d55e6cbb07a2989b785949e56091b39e54bd07ff92a9ff8d3bb1043d",
+    "size": 97237686,
     "mandatory": false,
-    "changelog": "Backend moved to Cloudflare Workers + D1. The app no longer contains any database key: license checks, coins, store, tasks and telemetry all go through the opx-api Worker. Daily sync; fully offline use."
+    "changelog": ""
   },
   "news": [
     {
