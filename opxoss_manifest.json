@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000030,
-    "versionName": "1.0.30",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.30/opxOSS-1.0.30.apk",
-    "sha256": "2e0d4814b2bba919dae495a3b2ab9842ab32d8caf714e0f29eccd10b03708935",
-    "size": 97250666,
+    "versionCode": 1000031,
+    "versionName": "1.0.31",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.31/opxOSS-1.0.31.apk",
+    "sha256": "96f1624054a5f8bd4460121d815891cc0368aad53941d92b130d2ea45840d5cd",
+    "size": 97253366,
     "mandatory": false,
-    "changelog": "Added ARTEX (AI pentest console) with its Web UI inside the app on all engines (rooted chroot, QEMU and UML)."
+    "changelog": "License lockdown: the app now runs only with an active admin-issued key verified by the server; self-service free keys are disabled."
   },
   "news": [
     {
