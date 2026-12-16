@@ -19,8 +19,8 @@
       "note": "Debian trixie arm64, same rootfs the rootless VM boots. arm64-v8a only.",
       "chroot64": {
         "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/chroot/chroot64-debian.tar.gz",
-        "sha256": "a2267b5b2b8772822bda9ab794e9ea449e71ed45ab169f21edbcd2a799667851",
-        "size": 297196885
+        "sha256": "bb7f710d0db30a98ee085f49051c6a5d5cb4eba5ad065f4ff9f85dc0464644d0",
+        "size": 396085017
       }
     },
     "debian_v2": {
@@ -29,8 +29,8 @@
       "note": "Debian trixie arm64, same tree as rootless-650. arm64-v8a only.",
       "chroot64": {
         "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/chroot/chroot64-debian.tar.gz",
-        "sha256": "a2267b5b2b8772822bda9ab794e9ea449e71ed45ab169f21edbcd2a799667851",
-        "size": 297196885
+        "sha256": "bb7f710d0db30a98ee085f49051c6a5d5cb4eba5ad065f4ff9f85dc0464644d0",
+        "size": 396085017
       }
     }
   },
@@ -39,18 +39,18 @@
     "note": "Local dev ships these inside the APK under assets/rootless/. This block is the OTA fallback; arm64-v8a only.",
     "qemu": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/qemu-system-aarch64",
-      "sha256": "59cd05e6e2dcdba6755aac95db62c69e679d43a959720e85e6be0afe57d74df7",
-      "size": 41448952
+      "sha256": "22ec5a5f4ff441730fc664819409362248cc27244da1cdc5f6741d84cbea9fa3",
+      "size": 41447376
     },
     "kernel": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/Image",
-      "sha256": "57cf5ce04531bda9302f01fb1e3dd9e065a15a9b7684390ba4b53fa617d01ece",
-      "size": 28995592
+      "sha256": "a93c09bc4788d182c32ba3a31bf9580d6a1effa61a04deb094239ad1e251bb59",
+      "size": 27947016
     },
     "initrd": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/initrd.img",
-      "sha256": "578bfb41e333f26c4281ce1481d720e0348d5fd25d14a440bafa607046567854",
-      "size": 13942802
+      "sha256": "bcfaa1497ab9a38ef860460019fb07873db73e789a10978f6883aeeee09b0470",
+      "size": 13946738
     },
     "libslirp": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/libslirp.so",
@@ -59,8 +59,8 @@
     },
     "rootfs": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/rootfs.imgz",
-      "sha256": "7ed1267edfa57942b3294245b7d323cffc594a8fd451330765970c5d67328371",
-      "size": 320453040
+      "sha256": "d1004402a263c7e9ef28b6d0b2bfd2ed0ffb5f13cc4318f853ca8efccc288bb7",
+      "size": 419648427
     }
   },
   "app": {
@@ -127,8 +127,8 @@
     "kernel_release": "7.2.0-rc4-g8897487c5223",
     "qemu": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/qemu-system-aarch64",
-      "sha256": "59cd05e6e2dcdba6755aac95db62c69e679d43a959720e85e6be0afe57d74df7",
-      "size": 41448952
+      "sha256": "22ec5a5f4ff441730fc664819409362248cc27244da1cdc5f6741d84cbea9fa3",
+      "size": 41447376
     },
     "libslirp": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/libslirp.so",
@@ -137,22 +137,22 @@
     },
     "kernel": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/Image",
-      "sha256": "57cf5ce04531bda9302f01fb1e3dd9e065a15a9b7684390ba4b53fa617d01ece",
-      "size": 28995592
+      "sha256": "a93c09bc4788d182c32ba3a31bf9580d6a1effa61a04deb094239ad1e251bb59",
+      "size": 27947016
     },
     "initrd": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/initrd.img",
-      "sha256": "578bfb41e333f26c4281ce1481d720e0348d5fd25d14a440bafa607046567854",
-      "size": 13942802
+      "sha256": "bcfaa1497ab9a38ef860460019fb07873db73e789a10978f6883aeeee09b0470",
+      "size": 13946738
     },
     "rootfs": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/qemu/rootfs.imgz",
-      "sha256": "7ed1267edfa57942b3294245b7d323cffc594a8fd451330765970c5d67328371",
-      "size": 320453040
+      "sha256": "d1004402a263c7e9ef28b6d0b2bfd2ed0ffb5f13cc4318f853ca8efccc288bb7",
+      "size": 419648427
     },
     "uml_kernel": {
       "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/uml/linux-uml",
-      "sha256": "0aaa871f47cd0df41623056961a24f8e242ac27a410152d6886eb441982d0f02",
+      "sha256": "86f6895d661bcee79d8df20506465247e417f4ccced14cdb81b2beb825c053ee",
       "size": 19395040
     },
     "uml_stub": {
