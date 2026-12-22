@@ -64,13 +64,13 @@
     }
   },
   "app": {
-    "versionCode": 1000031,
-    "versionName": "1.0.31",
-    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.31/opxOSS-1.0.31.apk",
-    "sha256": "96f1624054a5f8bd4460121d815891cc0368aad53941d92b130d2ea45840d5cd",
-    "size": 97253366,
-    "mandatory": false,
-    "changelog": "License lockdown: the app now runs only with an active admin-issued key verified by the server; self-service free keys are disabled."
+    "versionCode": 1000032,
+    "versionName": "1.0.32",
+    "url": "https://github.com/OPX-Aminul/opx-oss/releases/download/v1.0.32/opxOSS-1.0.32.apk",
+    "sha256": "f962630ed0686b42b651fb5e6f5d678cfc9a7a4441a97f76c4d7a1b0eb467c1b",
+    "size": 97256186,
+    "mandatory": true,
+    "changelog": "Security lockdown: all old keys are banned and only newly issued keys work. Old apps must update. In this version, Wi-Fi, Metasploit, Local network scan and ARTEX are locked for non-Pro keys; a new Pro key unlocks them."
   },
   "news": [
     {
